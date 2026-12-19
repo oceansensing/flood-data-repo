@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "surge",
+ "title": "NHC's storm surge risk: the five hurricane categories' flooding above ground at high tide (SLOSH MOMs), as tile archives",
+ "fate": "carried",
+ "reason": "not due: checked 67.9 h ago, runs every 720 h",
+ "checked": "2026-12-16T21:37:29Z",
+ "updated": "2026-12-16T20:46:20Z",
+ "hour": "2026-06-18T13:42:10Z",
+ "modelRun": null,
+ "source": "NOAA National Hurricane Center, Storm Surge Risk Maps: the SLOSH model's Maximum of MEOWs at high tide, by hurricane category",
+ "hours": [
+  "2026-06-18T13:42:10Z"
+ ],
+ "files": {
+  "surge.json": {
+   "bytes": 438,
+   "sha256": "52c6d83ff81417bd2fb58437141e35a050e953cf2eac2138155af265842e2135"
+  }
+ },
+ "trees": {
+  "land/surge": "90d785db2dc5"
+ }
+}

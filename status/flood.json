@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "flood",
+ "title": "Coastal flooding by level: the ground, the sea's reach and the low-lying acre above MHHW, as tile archives (NOAA OCM)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T19:27:07Z",
+ "updated": "2026-12-19T19:27:07Z",
+ "hour": "2025-10-06T15:28:31Z",
+ "modelRun": null,
+ "source": "NOAA Office for Coastal Management, Sea Level Rise Viewer: its DEMs and MHHW surfaces",
+ "hours": [
+  "2025-10-06T15:28:31Z"
+ ],
+ "files": {
+  "flood.json": {
+   "bytes": 219,
+   "sha256": "c6254c6e1295c762c382f10f92b2e65233b1ea07acd909ccbcceda0fab54989a"
+  }
+ },
+ "trees": {
+  "land/flood": "bc9e9eec2044"
+ }
+}

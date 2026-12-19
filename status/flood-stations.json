@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "flood-stations",
+ "title": "The tide stations' marks for the flood levels: MHHW and MLLW, the NWS's flood levels, the record and NOAA's 2022 sea level rise scenarios (NOAA CO-OPS)",
+ "fate": "carried",
+ "reason": "not due: checked 94.2 h ago, runs every 720 h",
+ "checked": "2026-12-15T19:18:48Z",
+ "updated": "2026-12-15T19:18:48Z",
+ "hour": "2026-12-15T16:32:45Z",
+ "modelRun": null,
+ "source": "NOAA CO-OPS",
+ "hours": [
+  "2026-12-15T16:32:45Z"
+ ],
+ "files": {
+  "flood-stations.json": {
+   "bytes": 61453,
+   "sha256": "a06f71915b85007ba94ed8861debd09c2de1631b52fb054bbc9c3d07aa3cab85"
+  }
+ }
+}
