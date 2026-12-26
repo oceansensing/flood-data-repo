@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T22:09:10Z",
+ "mode": "full",
+ "fates": {
+  "flood": "carried",
+  "flood-stations": "fresh",
+  "surge": "carried"
+ },
+ "reasons": {
+  "flood": "not due: checked 7.5 h ago, runs every 720 h",
+  "surge": "not due: checked 240.3 h ago, runs every 720 h"
+ },
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

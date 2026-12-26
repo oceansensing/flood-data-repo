@@ -1,0 +1,77 @@
+{
+ "schema": 2,
+ "generated": "2026-12-26T22:09:10Z",
+ "mode": "full",
+ "run": {
+  "id": "52013266818",
+  "url": "https://github.com/oceansensing/flood-data-repo/actions/runs/52013266818"
+ },
+ "schedule": {
+  "crons": [
+   "37 8 * * 1"
+  ],
+  "longestGapHours": 168.0
+ },
+ "products": {
+  "flood": {
+   "title": "Coastal flooding by level: the ground, the sea's reach and the low-lying acre above MHHW, as tile archives (NOAA OCM)",
+   "roots": [
+    "flood.json"
+   ],
+   "fate": "carried",
+   "reason": "not due: checked 7.5 h ago, runs every 720 h",
+   "checked": "2026-12-26T22:09:10Z",
+   "updated": "2026-12-26T14:25:08Z",
+   "hour": "2026-12-02T17:12:43Z",
+   "modelRun": null,
+   "source": "NOAA Office for Coastal Management, Sea Level Rise Viewer: its DEMs and MHHW surfaces; where it serves no surface, the high tide inside its own flood maps; USGS 3D Elevation Program lidar DEMs (1 m and 1/9 arc-second) in named places where NOAA's have no ground or hold land as water",
+   "hours": [
+    "2026-12-02T17:12:43Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 580.94,
+   "nearestOffsetHours": 580.94
+  },
+  "flood-stations": {
+   "title": "The tide stations' marks for the flood levels: MHHW and MLLW, the NWS's flood levels, the record, NOAA's 2022 sea level rise scenarios and the high tides of the last 30 days and three years (NOAA CO-OPS)",
+   "roots": [
+    "flood-stations.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T22:09:10Z",
+   "updated": "2026-12-26T22:09:10Z",
+   "hour": "2026-12-26T21:53:34Z",
+   "modelRun": null,
+   "source": "NOAA CO-OPS",
+   "hours": [
+    "2026-12-26T21:53:34Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.26,
+   "nearestOffsetHours": 0.26
+  },
+  "surge": {
+   "title": "NHC's storm surge risk: the five hurricane categories' flooding above ground at high tide (SLOSH MOMs), as tile archives",
+   "roots": [
+    "surge.json"
+   ],
+   "fate": "carried",
+   "reason": "not due: checked 240.3 h ago, runs every 720 h",
+   "checked": "2026-12-26T22:09:10Z",
+   "updated": "2026-12-16T20:46:20Z",
+   "hour": "2026-06-18T13:42:10Z",
+   "modelRun": null,
+   "source": "NOAA National Hurricane Center, Storm Surge Risk Maps: the SLOSH model's Maximum of MEOWs at high tide, by hurricane category",
+   "hours": [
+    "2026-06-18T13:42:10Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 4592.45,
+   "nearestOffsetHours": 4592.45
+  }
+ }
+}
