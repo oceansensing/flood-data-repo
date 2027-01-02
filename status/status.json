@@ -1,0 +1,115 @@
+{
+ "schema": 2,
+ "generated": "2027-01-02T12:06:09Z",
+ "mode": "full",
+ "run": {
+  "id": "53294130656",
+  "url": "https://github.com/oceansensing/flood-data-repo/actions/runs/53294130656"
+ },
+ "schedule": {
+  "crons": [
+   "37 8 * * 1"
+  ],
+  "longestGapHours": 168.0
+ },
+ "products": {
+  "flood": {
+   "title": "Coastal flooding by level: the ground, the sea's reach and the low-lying acre above MHHW, as tile archives (NOAA OCM)",
+   "roots": [
+    "flood.json"
+   ],
+   "fate": "carried",
+   "reason": "not due: checked 0.6 h ago, runs every 720 h",
+   "checked": "2027-01-02T12:06:09Z",
+   "updated": "2027-01-02T11:31:05Z",
+   "hour": "2026-12-02T17:12:43Z",
+   "modelRun": null,
+   "source": "NOAA Office for Coastal Management, Sea Level Rise Viewer: its DEMs and MHHW surfaces; where it serves no surface, the high tide inside its own flood maps; USGS 3D Elevation Program lidar DEMs (1 m and 1/9 arc-second) in named places where NOAA's have no ground or hold land as water",
+   "hours": [
+    "2026-12-02T17:12:43Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 738.89,
+   "nearestOffsetHours": 738.89
+  },
+  "flood-stations": {
+   "title": "The tide stations' marks for the flood levels: MHHW and MLLW, the NWS's flood levels, the record, NOAA's 2022 sea level rise scenarios and the high tides of the last 30 days and three years (NOAA CO-OPS and the National Weather Service)",
+   "roots": [
+    "flood-stations.json"
+   ],
+   "fate": "carried",
+   "reason": "not due: checked 18.0 h ago, runs every 24 h",
+   "checked": "2027-01-02T12:06:09Z",
+   "updated": "2027-01-01T18:05:09Z",
+   "hour": "2027-01-01T17:44:55Z",
+   "modelRun": null,
+   "source": "NOAA CO-OPS",
+   "hours": [
+    "2027-01-01T17:44:55Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 18.35,
+   "nearestOffsetHours": 18.35
+  },
+  "flood-reach": {
+   "title": "How far each place on the flood map lies by water from the forecast tide stations",
+   "roots": [
+    "flood-reach.json"
+   ],
+   "fate": "held",
+   "reason": "failed the consumer contract",
+   "checked": null,
+   "updated": null,
+   "hour": null,
+   "modelRun": null,
+   "source": null,
+   "hours": [],
+   "stale": true,
+   "staleCause": "ours",
+   "ageHours": null,
+   "nearestOffsetHours": null
+  },
+  "flood-unmapped": {
+   "title": "The land the flood map leaves out, and why: behind finished levees, up rivers past the tide, and where NOAA's survey has no height",
+   "roots": [
+    "flood-unmapped.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T12:06:09Z",
+   "updated": "2027-01-01T21:48:39Z",
+   "hour": "2027-01-01T21:48:34Z",
+   "modelRun": null,
+   "source": "NOAA Office for Coastal Management, Sea Level Rise Viewer; levees' areas: U.S. Army Corps of Engineers, National Levee Database",
+   "hours": [
+    "2027-01-01T21:48:34Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 14.29,
+   "nearestOffsetHours": 14.29
+  },
+  "surge": {
+   "title": "NHC's storm surge risk: the five hurricane categories' flooding above ground at high tide (SLOSH MOMs), as tile archives",
+   "roots": [
+    "surge.json"
+   ],
+   "fate": "carried",
+   "reason": "not due: checked 398.5 h ago, runs every 720 h",
+   "checked": "2027-01-02T12:06:09Z",
+   "updated": "2026-12-16T20:46:20Z",
+   "hour": "2026-06-18T13:42:10Z",
+   "modelRun": null,
+   "source": "NOAA National Hurricane Center, Storm Surge Risk Maps: the SLOSH model's Maximum of MEOWs at high tide, by hurricane category",
+   "hours": [
+    "2026-06-18T13:42:10Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 4750.4,
+   "nearestOffsetHours": 4750.4
+  }
+ }
+}

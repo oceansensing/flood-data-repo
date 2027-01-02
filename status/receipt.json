@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T12:06:09Z",
+ "mode": "full",
+ "fates": {
+  "flood": "carried",
+  "flood-stations": "carried",
+  "flood-reach": "held",
+  "flood-unmapped": "fresh",
+  "surge": "carried"
+ },
+ "reasons": {
+  "flood": "not due: checked 0.6 h ago, runs every 720 h",
+  "flood-stations": "not due: checked 18.0 h ago, runs every 24 h",
+  "surge": "not due: checked 398.5 h ago, runs every 720 h",
+  "flood-reach": "failed the consumer contract"
+ },
+ "built": {},
+ "withheld": {},
+ "deploy": false,
+ "notes": [
+  "contract check failed; not deploying",
+  "flood-reach: nothing of it is published yet (failed the consumer contract)"
+ ],
+ "behind": [
+  "flood-reach (never published, held)"
+ ],
+ "tile_keys": {}
+}

@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "product": "flood-reach",
+ "title": "How far each place on the flood map lies by water from the forecast tide stations",
+ "fate": "held",
+ "reason": "failed the consumer contract",
+ "checked": null,
+ "began": null,
+ "updated": null,
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {}
+}

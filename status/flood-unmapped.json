@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "flood-unmapped",
+ "title": "The land the flood map leaves out, and why: behind finished levees, up rivers past the tide, and where NOAA's survey has no height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T12:06:09Z",
+ "began": "2027-01-02T12:06:01Z",
+ "updated": "2027-01-01T21:48:39Z",
+ "hour": "2027-01-01T21:48:34Z",
+ "modelRun": null,
+ "source": "NOAA Office for Coastal Management, Sea Level Rise Viewer; levees' areas: U.S. Army Corps of Engineers, National Levee Database",
+ "hours": [
+  "2027-01-01T21:48:34Z"
+ ],
+ "files": {
+  "flood-unmapped.json": {
+   "bytes": 1267944,
+   "sha256": "4b0fb659f65a6b2fc38904b6c99483023de2dd45c24ac7fbd1d485c8d36f48b5"
+  }
+ }
+}

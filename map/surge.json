@@ -1,0 +1,9 @@
+{
+ "header": {
+  "refTime": "2026-06-18T13:42:10Z",
+  "source": "NOAA National Hurricane Center, Storm Surge Risk Maps: the SLOSH model's Maximum of MEOWs at high tide, by hurricane category",
+  "citation": "Zachry, B. C., W. J. Booth, J. R. Rhome and T. M. Sharon, 2015: A National View of Storm Surge Risk and Inundation. Weather, Climate, and Society, 7 (2), 109-117"
+ },
+ "version": "90d785db2dc5",
+ "index": "land/surge/index.json"
+}
